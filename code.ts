@@ -368,7 +368,7 @@ figma.ui.onmessage = async (msg: PaletteMessage | ColorHistoryMessage | SavedPal
       };
 
       // Helper to check if a value is direct RGB
-      const isDirectRGB = (value: any): value is RGB => {
+      const isDirectRGB = (value: unknown): value is RGB => {
         return typeof value === 'object' && value !== null &&
           'r' in value && 'g' in value && 'b' in value &&
           typeof value.r === 'number' && typeof value.g === 'number' && typeof value.b === 'number';
@@ -464,7 +464,7 @@ figma.ui.onmessage = async (msg: PaletteMessage | ColorHistoryMessage | SavedPal
                               externalCollectionMap.get(referencedVar.variableCollectionId);
 
         // Try to get the value from various modes
-        let referencedValue: any;
+        let referencedValue: VariableValue | undefined;
         const modeIds = Object.keys(referencedVar.valuesByMode);
 
         if (refCollection && refCollection.modes.length > 0) {

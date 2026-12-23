@@ -179,31 +179,6 @@
             /* Chrome, Safari, Opera */
         }
 
-        /* Variables suggestions dropdown (dynamically created - applies scrollbar-thin styles) */
-        .variables-suggestions {
-            scrollbar-width: thin;
-            /* Firefox */
-            scrollbar-color: var(--scrollbar-thumb-bg) var(--scrollbar-track-bg);
-        }
-
-        .variables-suggestions::-webkit-scrollbar {
-            width: var(--scrollbar-width-thin);
-        }
-
-        .variables-suggestions::-webkit-scrollbar-track {
-            background: var(--scrollbar-track-bg);
-            border-radius: var(--scrollbar-border-radius-thin);
-        }
-
-        .variables-suggestions::-webkit-scrollbar-thumb {
-            background: var(--scrollbar-thumb-bg);
-            border-radius: var(--scrollbar-border-radius-thin);
-            transition: background 0.2s ease;
-        }
-
-        .variables-suggestions::-webkit-scrollbar-thumb:hover {
-            background: var(--scrollbar-thumb-bg-hover);
-        }
 
         /* Global custom scrollbar styles for all scrollable elements */
         ::-webkit-scrollbar {
@@ -412,10 +387,6 @@
             flex: 1;
             border-radius: 2px;
             min-width: 8px;
-        }
-
-        .preset-group {
-            margin-bottom: 16px;
         }
 
 
@@ -1276,14 +1247,6 @@
             gap: 4px;
         }
 
-        .ModeSwitch {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 8px;
-            position: relative;
-        }
-
         .top-controls {
             display: flex;
             gap: 6px;
@@ -1335,12 +1298,6 @@
 
         label.label-small {
             font-size: 11px;
-            font-weight: 500;
-            color: var(--text-color-light);
-        }
-
-        label.label-tiny {
-            font-size: 10px;
             font-weight: 500;
             color: var(--text-color-light);
         }
@@ -1426,12 +1383,6 @@
             opacity: 0.6;
         }
 
-        .input-row {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
         /* --- ModeSwitch --- */
         .tabs {
             display: flex;
@@ -1463,32 +1414,8 @@
             display: none;
         }
 
-        /* Frame Edit Button */
-        .frame-edit-btn {
-            position: absolute;
-            right: 0;
-            top: 50%;
-            transform: translateY(-50%);
-            width: 16px;
-            height: 20px;
-            padding-left: 2px;
-            background: var(--surface-color);
-            color: var(--text-color);
-            border-radius: var(--border-radius-md) 0 0 var(--border-radius-md);
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: all 0.2s ease;
-            z-index: 10;
-        }
 
 
-
-        .frame-edit-btn:hover {
-            background: var(--button-secondary-bg-hover);
-            border-color: var(--border-color);
-        }
 
         /* Frame Details Dropdown */
         .frame-details-dropdown {
@@ -1548,13 +1475,6 @@
             background: var(--primary-color);
             color: var(--surface-color);
             box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-        }
-
-        .ModeSwitch select {
-            width: 110px;
-            font-size: 12px;
-            height: 28px;
-            padding: 4 8px;
         }
 
 
@@ -1748,86 +1668,6 @@
         }
 
         /* --- Advanced Controls --- */
-        .advanced-wrapper {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-        }
-
-        .range-control {
-            padding: 4px 0;
-        }
-
-        .range-inputs {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-        }
-
-        .range-input-group {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .range-label {
-            min-width: 40px;
-            /* Uses base label styles with small variant */
-        }
-
-        .range-slider {
-            flex: 1;
-            height: 4px;
-            background: var(--border-color);
-            border-radius: var(--border-radius-xs);
-            outline: none;
-            -webkit-appearance: none;
-        }
-
-        .range-slider::-webkit-slider-thumb {
-            appearance: none;
-            width: 16px;
-            height: 16px;
-            background: var(--primary-color);
-            border-radius: var(--border-radius-full);
-            cursor: pointer;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
-        }
-
-        .range-slider::-moz-range-thumb {
-            width: 16px;
-            height: 16px;
-            background: var(--primary-color);
-            border-radius: var(--border-radius-full);
-            cursor: pointer;
-            border: none;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
-        }
-
-        .range-value {
-            min-width: 35px;
-            font-size: 11px;
-            color: var(--text-color);
-            font-weight: 500;
-            text-align: right;
-        }
-
-        .adjustment-controls {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-        }
-
-        .adjustment-group {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .adjustment-label {
-            min-width: 60px;
-            /* Uses base label styles with small variant */
-        }
 
         .preset-buttons {
             display: grid;
@@ -1858,19 +1698,6 @@
         }
 
         /* --- Palette Preview --- */
-        .preview-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 8px;
-        }
-
-        .preview-header select {
-            width: 120px;
-            font-size: 12px;
-            height: 28px;
-            padding: 4px 8px;
-        }
 
         .palette-preview-container {
             display: flex;
@@ -2174,51 +2001,6 @@
             transition: opacity 0.15s;
         }
 
-        .palette-steps {
-            display: flex;
-            font-size: 10px;
-            color: var(--text-color-light);
-            font-weight: 500;
-        }
-
-        .palette-step-label {
-            flex: 1;
-            text-align: center;
-            padding: 2px 0;
-        }
-
-        /* --- Color Accessibility --- */
-        .color-accessibility {
-            display: flex;
-            justify-content: space-between;
-            font-size: 11px;
-            color: var(--text-color-light);
-            margin-top: 8px;
-        }
-
-        .accessibility-item {
-            display: flex;
-            align-items: center;
-            gap: 4px;
-        }
-
-        .accessibility-indicator {
-            width: 8px;
-            height: 8px;
-            border-radius: var(--border-radius-full);
-        }
-
-        .accessibility-pass {
-            background-color: #22c55e;
-        }
-
-        .accessibility-warn {
-            background-color: #f59e0b;
-        }
-
-        .accessibility-fail {
-            background-color: #ef4444;
-        }
 
 
 
@@ -2229,34 +2011,6 @@
             grid-template-columns: 1fr 1fr;
             row-gap: 4px;
             column-gap: 8px;
-        }
-
-        .row-selector {
-            display: flex;
-            row-gap: 4px;
-            column-gap: 8px;
-            flex-direction: column;
-        }
-
-        .option-bg {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            cursor: pointer;
-            font-size: 12px;
-            color: var(--text-color);
-            font-weight: 500;
-            transition: all 0.2s ease;
-            position: relative;
-            background: var(--surface-color);
-            border-radius: var(--border-radius);
-            border: 1px solid var(--border-color);
-            padding: 6px;
-        }
-
-        .option-bg:hover {
-            color: var(--primary-color);
-            background: var(--surface-color-hover);
         }
 
         .option-no-bg {
@@ -2359,74 +2113,7 @@
             box-shadow: 0 0 0 3px rgba(0, 36, 61, 0.3);
         }
 
-        .auto-update-toggle {
-            background: var(--button-secondary-bg);
-            border: 1px solid var(--border-color);
-            border-radius: var(--border-radius);
-            padding: 6px 8px;
-            font-size: 10px;
-            font-weight: 500;
-            color: var(--text-color-light);
-        }
 
-        /* --- Variables Configuration --- */
-        .variables-config {
-            display: flex;
-            gap: 8px;
-            margin-bottom: 8px;
-        }
-
-        .input-group {
-            flex: 1;
-            position: relative;
-        }
-
-        .input-group label {
-            /* Uses base label styles with small variant */
-            margin-bottom: 4px;
-        }
-
-        .input-group-with-actions {
-            flex: 1;
-            display: flex;
-            align-items: flex-end;
-            gap: 6px;
-        }
-
-
-        .variables-preview {
-            background: var(--bg-color);
-            border-radius: var(--border-radius);
-            padding: 6px 8px;
-            margin-bottom: 6px;
-        }
-
-        .preview-label {
-            /* Uses base label styles with tiny variant */
-            margin-bottom: 4px;
-        }
-
-        .preview-examples {
-            display: flex;
-            gap: 6px;
-            flex-wrap: wrap;
-        }
-
-        .preview-item {
-            font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
-            font-size: 10px;
-            background: var(--surface-color);
-            color: var(--primary-color);
-            padding: 2px 6px;
-            border-radius: var(--border-radius-xs);
-            border: 1px solid var(--border-color);
-        }
-
-        .variables-help {
-            font-size: 10px;
-            color: var(--text-color-light);
-            font-style: italic;
-        }
 
         /* --- Suggestions Dropdown --- */
         .suggestion-panel {
@@ -2474,48 +2161,7 @@
             padding: 3px 6px;
         }
 
-        .live-editing-control {
-            margin-bottom: 8px;
-        }
 
-        .live-editing-label {
-            display: flex;
-            align-items: flex-start;
-            gap: 8px;
-            cursor: pointer;
-            font-size: 12px;
-            margin-bottom: 0;
-            padding: 6px 8px;
-            border-radius: var(--border-radius);
-            transition: all 0.2s ease;
-            position: relative;
-        }
-
-        .live-editing-label:hover {
-            background: var(--button-secondary-bg);
-        }
-
-
-
-        .live-editing-text {
-            font-weight: 500;
-            color: var(--text-color);
-            line-height: 1.2;
-        }
-
-        .live-editing-description {
-            color: var(--text-color-light);
-            font-size: 11px;
-            line-height: 1.2;
-            margin-left: auto;
-            text-align: right;
-            flex-shrink: 0;
-        }
-
-        #collectionNameDisplay {
-            font-weight: 500;
-            color: var(--text-color);
-        }
 
         .icon-btn {
             width: 24px;
@@ -2666,24 +2312,6 @@
         button.secondary.active {
             background: var(--primary-color);
             color: white;
-        }
-
-        button.danger {
-            background: var(--danger-color);
-        }
-
-        button.danger:hover {
-            background: var(--danger-color-hover);
-        }
-
-        .expand-arrow {
-            font-size: 10px;
-            transition: transform 0.2s ease;
-            opacity: 0.7;
-        }
-
-        .expand-arrow.expanded {
-            transform: rotate(180deg);
         }
 
         .hidden {
@@ -3102,12 +2730,6 @@
         }
 
 
-        .custom-name-label {
-            font-size: 12px;
-            font-weight: 500;
-            color: var(--text-color);
-        }
-
         .label-small {
             font-size: 11px;
             vertical-align: middle;
@@ -3163,20 +2785,6 @@
             border-radius: var(--border-radius);
         }
 
-        .hsl-input {
-            width: 100%;
-            padding: 6px;
-            border: 1px solid var(--border-color);
-            border-radius: 4px;
-            font-size: 12px;
-        }
-
-        .input-label {
-            display: block;
-            margin-bottom: 4px;
-            font-weight: 500;
-        }
-
         .clear-btn {
             background: none;
             border: none;
@@ -3197,11 +2805,6 @@
         }
 
 
-        .button-flex-fill {
-            flex: 1;
-            height: 28px;
-        }
-
         /* --- Modal Components --- */
         .modal-header {
             display: flex;
@@ -3221,30 +2824,12 @@
             gap: 8px;
         }
 
-        .modal-custom-name {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-        }
-
-        .modal-button-row {
-            display: flex;
-            gap: 8px;
-        }
-
         .color-controls-row {
             display: flex;
             align-items: center;
             gap: 8px;
             flex: 1;
             position: relative;
-        }
-
-        .hsl-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            gap: 8px;
-            font-size: 12px;
         }
 
         /* --- Canvas & Color Picker --- */
@@ -3273,28 +2858,6 @@
             height: 100%;
         }
 
-
-        .handle-color {
-            width: 12px;
-            height: 12px;
-            border-radius: 50%;
-            transform: translate(-50%, -50%);
-        }
-
-        .handle-hue {
-            top: -2px;
-            width: 4px;
-            height: 20px;
-            border-radius: 2px;
-            transform: translateX(-50%);
-        }
-
-        .color-preview {
-            width: 28px;
-            height: 28px;
-            border: 1px solid var(--border-color);
-            border-radius: 4px;
-        }
 
         /* --- Base Color Picker Inline --- */
         .base-color-picker-inline {
@@ -3420,49 +2983,9 @@
             flex-shrink: 0;
         }
 
-        .hsl-inputs-inline {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 8px;
-        }
-
-        .hsl-input-group {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-        }
-
-        .hsl-input-group label {
-            font-size: 10px;
-            font-weight: 600;
-            color: var(--text-color-light);
-            text-transform: uppercase;
-        }
-
-        .hsl-input-group input {
-            width: 100%;
-            height: 28px;
-            padding: 4px 6px;
-            border: 1px solid var(--border-color);
-            border-radius: var(--border-radius-sm);
-            font-size: 11px;
-            text-align: center;
-            background: var(--surface-color);
-            color: var(--text-color);
-        }
-
-        .hsl-input-group input:focus {
-            outline: none;
-            border-color: var(--primary-color);
-        }
-
         /* --- Utility Classes --- */
         .display-none {
             display: none !important;
-        }
-
-        .advanced-settings-hidden {
-            display: none;
         }
 
 
@@ -4624,10 +4147,6 @@
         // Bezier editor state
         let bezierDrag = null;
         let canvas, ctx;
-
-        // Tailwind color steps
-        const TAILWIND_STEPS = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950];
-        const MATERIAL_STEPS = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900];
 
         // --- Variables Suggestions ---
         let variableCollectionsCache = [];
@@ -8837,7 +8356,6 @@
 
             // Get existing cards
             const existingCards = container.querySelectorAll('.compare-card');
-            const existingIds = Array.from(existingCards).map(card => card.id.replace('compareCard_', '').replace('defaultCompareCard', 'default'));
 
             // Remove cards that no longer exist in palettes
             existingCards.forEach(card => {
@@ -10778,25 +10296,6 @@
             setTimeout(() => document.addEventListener('mousedown', _autoAdjustOutside, true), 0);
         }
 
-        // Blend two HSL colors with a given progress (0 = first color, 1 = second color)
-        function blendHsl(hsl1, hsl2, progress) {
-            // Handle hue blending (shortest path around color wheel)
-            let h1 = hsl1[0], h2 = hsl2[0];
-            let diff = h2 - h1;
-
-            // Find shortest path around color wheel
-            if (diff > 180) {
-                h1 += 360;
-            } else if (diff < -180) {
-                h2 += 360;
-            }
-
-            const blendedH = (h1 + (h2 - h1) * progress) % 360;
-            const blendedS = hsl1[1] + (hsl2[1] - hsl1[1]) * progress;
-            const blendedL = hsl1[2] + (hsl2[2] - hsl1[2]) * progress;
-
-            return [blendedH < 0 ? blendedH + 360 : blendedH, blendedS, blendedL];
-        }
         // Edit individual color in the palette
         function editIndividualColor(step, currentHex, swatchElement) {
             // Show all palette action buttons
@@ -10911,12 +10410,10 @@
             // Set up high-DPI canvases for crisp rendering
             setupHighDPICanvasCustom(colorSquare, colorSquareCtx, containerWidth, 100);
             setupHighDPICanvasCustom(hueSlider, hueSliderCtx, containerWidth, 16);
-            // const colorPreview = modal.querySelector('#colorPreview'); // Removed - preview no longer in UI
             const hexInput = modal.querySelector('#colorEditHex');
             const closeBtn = modal.querySelector('#closeColorEdit');
             const saveBtn = modal.querySelector('#saveColorName');
             const nameInput = modal.querySelector('#colorNameInput');
-            const modalHeader = modal.querySelector('.modal-header');
 
             // Current color state
             let currentColor = hexToHsl(currentHex);
