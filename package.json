@@ -1,6 +1,6 @@
 {
   "name": "ToneCurve",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Advanced color palette generator for Figma with HSL, OKLCH, and Tailwind support",
   "main": "code.js",
   "scripts": {
@@ -10,7 +10,7 @@
     "watch": "npm run build -- --watch"
   },
   "author": "",
-  "license": "",
+  "license": "MIT",
   "devDependencies": {
     "@figma/eslint-plugin-figma-plugins": "*",
     "@figma/plugin-typings": "^1.115.0",
